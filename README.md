@@ -1,5 +1,8 @@
 # http-diff-check
 
+[![CI](https://github.com/adityamulawarman/http-diff-check/actions/workflows/ci.yml/badge.svg)](https://github.com/adityamulawarman/http-diff-check/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Free, zero-dependency Python CLI to check whether a URL supports `ETag` / `HTTP 304 Not Modified` conditional caching and measure its HTML noise ratio (scripts, styles, SVGs, comments, relative timestamps, CSRF nonces, and tracking query params) before setting up automated monitoring.
 
 ## Install
